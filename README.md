@@ -1,5 +1,7 @@
 # FMCG Sales Analysis
 
+**📊 [Live interactive dashboard](https://shibliahd.github.io/dashboards/fmcg/)**: filter the data and hover any chart.
+
 Which products drive revenue for a fast-moving consumer goods (FMCG) business, when do people buy, and do promotions pay off?
 
 **Tools:** MySQL (window functions, CTEs) · Python for charts · Power BI dashboard coming next
