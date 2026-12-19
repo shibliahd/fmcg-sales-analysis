@@ -3,6 +3,7 @@
 Which products drive revenue for a fast-moving consumer goods (FMCG) business, when do people buy, and do promotions pay off?
 
 **Tools:** MySQL (window functions, CTEs) · Python for charts · Power BI dashboard coming next
+
 **Data:** 190,754 daily sales records, Jan 2022 – Dec 2024, 30 products, 3 channels, 3 regions
 
 ---
